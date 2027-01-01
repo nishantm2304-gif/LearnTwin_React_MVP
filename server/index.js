@@ -1,8 +1,8 @@
 import 'dotenv/config';
 import { createServer } from 'node:http';
 
-const port = Number(process.env.API_PORT || 3001);
-const host = process.env.API_HOST || '127.0.0.1';
+const port = Number(process.env.PORT || process.env.API_PORT || 3001);
+const host = '0.0.0.0';
 const maxBodyBytes = 16 * 1024;
 const requestLimit = 12;
 const requestWindowMs = 60 * 1000;
